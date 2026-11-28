@@ -1,0 +1,14 @@
+{
+    "ActionImage": ["Cat.png"],
+    "PauseTime": {
+        "PauseType": "common",
+        "Time": 60
+    },
+    "Motions": {
+        "Drink": {
+            "File": "Actions/Drink.json",
+            "FadeInTime": 0.5,
+            "FadeOutTime": 0.5
+        }
+    }
+}

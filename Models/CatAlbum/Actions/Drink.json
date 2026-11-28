@@ -1,0 +1,11 @@
+{
+    "ActionImage": [
+        "Images/drink_0.png",
+        "Images/drink_1.png",
+        "Images/drink_2.png",
+        "Images/drink_3.png"],
+    "PauseTime": {
+        "PauseType": "alone",
+        "Time": [0.2, 0.6, 0.2, 0.2]
+    }
+}
