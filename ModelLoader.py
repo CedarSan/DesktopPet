@@ -71,7 +71,7 @@ class AlbumLoader(AbstractModelLoader, QLabel):
     def __init__(self, model_path):
         """
         Album 模型加载器 \n
-        model_path: 模型所在路径(常见为 name.model3.json)
+        model_path: 模型所在路径(建议定义为 index.json)
         """
         QLabel.__init__(self)
         AbstractModelLoader.__init__(self, model_path)
